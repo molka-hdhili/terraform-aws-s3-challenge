@@ -10,7 +10,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "terraform-state-molka-2026-645397339840"
+    bucket       = "terraform-state-maram-2026"
     key          = "terraform/challenge/terraform.tfstate"
     region       = "us-east-1"
     encrypt      = true
@@ -23,7 +23,7 @@ provider "aws" {
 }
 
 resource "aws_s3_object" "demo" {
-  bucket       = "terraform-demo-molka-645397339840-2026"
+  bucket       = "terraform-demo-maram-2026"
   key          = "challenge/hello.txt"
   content      = "Hello! My first Terraform deployment on AWS."
   content_type = "text/plain"
